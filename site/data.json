@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T15:38:28+00:00",
-    "run_date": "2026-11-28",
+    "generated_at": "2026-11-29T15:40:01+00:00",
+    "run_date": "2026-11-29",
     "counts": {
       "total": 14,
       "open": 14,
@@ -21,7 +21,7 @@
         "name": "EU Funding & Tenders",
         "status": "ok",
         "message": "",
-        "count": 104
+        "count": 111
       },
       {
         "name": "Fondation de France",
@@ -61,7 +61,7 @@
       ],
       "date_first_seen": "2026-08-06",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     },
     {
@@ -92,7 +92,7 @@
       ],
       "date_first_seen": "2026-10-27",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     },
     {
@@ -121,7 +121,7 @@
       ],
       "date_first_seen": "2026-11-03",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     },
     {
@@ -152,7 +152,7 @@
       ],
       "date_first_seen": "2026-11-23",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     },
     {
@@ -181,7 +181,7 @@
       ],
       "date_first_seen": "2026-11-18",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     },
     {
@@ -212,7 +212,7 @@
       ],
       "date_first_seen": "2026-11-27",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     },
     {
@@ -241,7 +241,7 @@
       ],
       "date_first_seen": "2026-10-25",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     },
     {
@@ -270,7 +270,7 @@
       ],
       "date_first_seen": "2026-09-19",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     },
     {
@@ -299,7 +299,7 @@
       ],
       "date_first_seen": "2026-11-26",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     },
     {
@@ -328,7 +328,7 @@
       ],
       "date_first_seen": "2026-11-26",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     },
     {
@@ -357,7 +357,7 @@
       ],
       "date_first_seen": "2026-08-06",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     },
     {
@@ -386,7 +386,7 @@
       ],
       "date_first_seen": "2026-10-07",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     },
     {
@@ -415,7 +415,7 @@
       ],
       "date_first_seen": "2026-09-18",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     },
     {
@@ -444,7 +444,7 @@
       ],
       "date_first_seen": "2026-10-15",
       "is_new": false,
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "expired": false
     }
   ]
