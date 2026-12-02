@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T19:25:22+00:00",
-    "run_date": "2026-11-30",
+    "generated_at": "2026-12-02T02:51:55+00:00",
+    "run_date": "2026-12-02",
     "counts": {
-      "total": 14,
-      "open": 14,
+      "total": 13,
+      "open": 13,
       "new": 0,
       "by_source": {
-        "EU Funding & Tenders": 14
+        "EU Funding & Tenders": 13
       }
     },
     "sources": [
@@ -21,7 +21,7 @@
         "name": "EU Funding & Tenders",
         "status": "ok",
         "message": "",
-        "count": 107
+        "count": 133
       },
       {
         "name": "Fondation de France",
@@ -33,37 +33,6 @@
     "deadline_highlight_days": 30
   },
   "opportunities": [
-    {
-      "id": "1830d109e8096861",
-      "source": "EU Funding & Tenders",
-      "source_type": "auto",
-      "title": "Understanding inhabitant’s experiences of neighbourhoods to support their health and well-being",
-      "donor": "European Union",
-      "description": "Call/topic: HORIZON-NEB-2026-01-PARTICIPATION-03.",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-03",
-      "funding_range": null,
-      "deadline": "2026-12-01",
-      "deadline_approx": false,
-      "source_geography": [],
-      "eligibility_notes": "EU institutional grant — likely needs 2+ yrs audited accounts, PIC registration, often a consortium. Stretch / not yet eligible.",
-      "geography": [
-        "Unspecified"
-      ],
-      "themes": [
-        "Health",
-        "MHPSS"
-      ],
-      "relevance_score": 38,
-      "relevance_reasons": [
-        "geo:Unspecified",
-        "theme:Health",
-        "theme:MHPSS"
-      ],
-      "date_first_seen": "2026-08-06",
-      "is_new": false,
-      "last_seen": "2026-11-30",
-      "expired": false
-    },
     {
       "id": "01c921ccfe5e5b38",
       "source": "EU Funding & Tenders",
@@ -92,7 +61,7 @@
       ],
       "date_first_seen": "2026-10-27",
       "is_new": false,
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "expired": false
     },
     {
@@ -121,7 +90,7 @@
       ],
       "date_first_seen": "2026-11-03",
       "is_new": false,
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "expired": false
     },
     {
@@ -152,7 +121,7 @@
       ],
       "date_first_seen": "2026-11-23",
       "is_new": false,
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "expired": false
     },
     {
@@ -181,7 +150,7 @@
       ],
       "date_first_seen": "2026-11-18",
       "is_new": false,
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "expired": false
     },
     {
@@ -212,7 +181,7 @@
       ],
       "date_first_seen": "2026-11-27",
       "is_new": false,
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "expired": false
     },
     {
@@ -241,7 +210,7 @@
       ],
       "date_first_seen": "2026-10-25",
       "is_new": false,
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "expired": false
     },
     {
@@ -270,7 +239,7 @@
       ],
       "date_first_seen": "2026-09-19",
       "is_new": false,
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "expired": false
     },
     {
@@ -299,7 +268,7 @@
       ],
       "date_first_seen": "2026-11-26",
       "is_new": false,
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "expired": false
     },
     {
@@ -328,7 +297,7 @@
       ],
       "date_first_seen": "2026-11-26",
       "is_new": false,
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "expired": false
     },
     {
@@ -357,7 +326,7 @@
       ],
       "date_first_seen": "2026-08-06",
       "is_new": false,
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "expired": false
     },
     {
@@ -386,7 +355,7 @@
       ],
       "date_first_seen": "2026-10-07",
       "is_new": false,
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "expired": false
     },
     {
@@ -415,7 +384,7 @@
       ],
       "date_first_seen": "2026-09-18",
       "is_new": false,
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "expired": false
     },
     {
@@ -444,7 +413,7 @@
       ],
       "date_first_seen": "2026-10-15",
       "is_new": false,
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "expired": false
     }
   ]
