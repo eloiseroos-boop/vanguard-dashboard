@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T14:58:33+00:00",
-    "run_date": "2026-12-04",
+    "generated_at": "2026-12-05T15:43:49+00:00",
+    "run_date": "2026-12-05",
     "counts": {
       "total": 13,
       "open": 13,
@@ -61,7 +61,7 @@
       ],
       "date_first_seen": "2026-10-27",
       "is_new": false,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "expired": false
     },
     {
@@ -90,7 +90,7 @@
       ],
       "date_first_seen": "2026-11-03",
       "is_new": false,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "expired": false
     },
     {
@@ -121,7 +121,7 @@
       ],
       "date_first_seen": "2026-11-23",
       "is_new": false,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "expired": false
     },
     {
@@ -150,7 +150,7 @@
       ],
       "date_first_seen": "2026-11-18",
       "is_new": false,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "expired": false
     },
     {
@@ -181,7 +181,7 @@
       ],
       "date_first_seen": "2026-11-27",
       "is_new": false,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "expired": false
     },
     {
@@ -210,7 +210,7 @@
       ],
       "date_first_seen": "2026-10-25",
       "is_new": false,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "expired": false
     },
     {
@@ -239,7 +239,7 @@
       ],
       "date_first_seen": "2026-09-19",
       "is_new": false,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "expired": false
     },
     {
@@ -268,7 +268,7 @@
       ],
       "date_first_seen": "2026-11-26",
       "is_new": false,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "expired": false
     },
     {
@@ -297,7 +297,7 @@
       ],
       "date_first_seen": "2026-11-26",
       "is_new": false,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "expired": false
     },
     {
@@ -326,7 +326,7 @@
       ],
       "date_first_seen": "2026-08-06",
       "is_new": false,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "expired": false
     },
     {
@@ -355,7 +355,7 @@
       ],
       "date_first_seen": "2026-10-07",
       "is_new": false,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "expired": false
     },
     {
@@ -384,7 +384,7 @@
       ],
       "date_first_seen": "2026-09-18",
       "is_new": false,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "expired": false
     },
     {
@@ -413,7 +413,7 @@
       ],
       "date_first_seen": "2026-10-15",
       "is_new": false,
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "expired": false
     }
   ]
