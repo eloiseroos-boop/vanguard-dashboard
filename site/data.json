@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T23:40:31+00:00",
-    "run_date": "2026-12-11",
+    "generated_at": "2026-12-12T22:22:09+00:00",
+    "run_date": "2026-12-12",
     "counts": {
-      "total": 13,
-      "open": 13,
+      "total": 12,
+      "open": 12,
       "new": 0,
       "by_source": {
-        "EU Funding & Tenders": 13
+        "EU Funding & Tenders": 12
       }
     },
     "sources": [
@@ -34,37 +34,6 @@
   },
   "opportunities": [
     {
-      "id": "01c921ccfe5e5b38",
-      "source": "EU Funding & Tenders",
-      "source_type": "auto",
-      "title": "Support to Civil Society Organisations (CSOs) and Support to Human Rights and Democracy (HR&D)",
-      "donor": "European Union",
-      "description": "Call/topic: EuropeAid/187757/DD/ACT/KH.",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EuropeAid/187757/DD/ACT/KH",
-      "funding_range": null,
-      "deadline": "2026-12-11",
-      "deadline_approx": false,
-      "source_geography": [],
-      "eligibility_notes": "EU institutional grant — likely needs 2+ yrs audited accounts, PIC registration, often a consortium. Stretch / not yet eligible.  •  Large institutional donor (AFD / EuropeAid / Expertise France) — typically requires multi-year audited accounts. Stretch.",
-      "geography": [
-        "Unspecified"
-      ],
-      "themes": [
-        "Protection",
-        "Solidarity"
-      ],
-      "relevance_score": 38,
-      "relevance_reasons": [
-        "geo:Unspecified",
-        "theme:Protection",
-        "theme:Solidarity"
-      ],
-      "date_first_seen": "2026-10-27",
-      "is_new": false,
-      "last_seen": "2026-12-11",
-      "expired": false
-    },
-    {
       "id": "ca5cf730fe2e23af",
       "source": "EU Funding & Tenders",
       "source_type": "auto",
@@ -90,7 +59,7 @@
       ],
       "date_first_seen": "2026-11-03",
       "is_new": false,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "expired": false
     },
     {
@@ -121,7 +90,7 @@
       ],
       "date_first_seen": "2026-11-23",
       "is_new": false,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "expired": false
     },
     {
@@ -150,7 +119,7 @@
       ],
       "date_first_seen": "2026-11-18",
       "is_new": false,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "expired": false
     },
     {
@@ -181,7 +150,7 @@
       ],
       "date_first_seen": "2026-11-27",
       "is_new": false,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "expired": false
     },
     {
@@ -210,7 +179,7 @@
       ],
       "date_first_seen": "2026-10-25",
       "is_new": false,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "expired": false
     },
     {
@@ -239,7 +208,7 @@
       ],
       "date_first_seen": "2026-09-19",
       "is_new": false,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "expired": false
     },
     {
@@ -268,7 +237,7 @@
       ],
       "date_first_seen": "2026-11-26",
       "is_new": false,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "expired": false
     },
     {
@@ -297,7 +266,7 @@
       ],
       "date_first_seen": "2026-11-26",
       "is_new": false,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "expired": false
     },
     {
@@ -326,7 +295,7 @@
       ],
       "date_first_seen": "2026-08-06",
       "is_new": false,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "expired": false
     },
     {
@@ -355,7 +324,7 @@
       ],
       "date_first_seen": "2026-10-07",
       "is_new": false,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "expired": false
     },
     {
@@ -384,7 +353,7 @@
       ],
       "date_first_seen": "2026-09-18",
       "is_new": false,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "expired": false
     },
     {
@@ -413,7 +382,7 @@
       ],
       "date_first_seen": "2026-10-15",
       "is_new": false,
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "expired": false
     }
   ]
